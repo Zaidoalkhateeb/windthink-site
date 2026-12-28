@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100">
+  <!-- WT from the WINDTHINK wordmark, in the header logo's colours: grey W, navy T, no background. -->
+  <clipPath id="c"><rect x="0" y="15" width="100" height="73"/></clipPath>
+  <g clip-path="url(#c)" fill="none" stroke-width="10" stroke-linejoin="miter" stroke-miterlimit="10">
+    <path d="M1 2 14.5 96 28 26 41.5 96 55 2" stroke="#aba9a9"/>
+    <path d="M58 20H99M78.5 15V96" stroke="#1c204c"/>
+  </g>
+</svg>
