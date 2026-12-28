@@ -1,6 +1,6 @@
 {
   "index.html": {
-    "file": "assets/index-BGvsj_Ai.js",
+    "file": "assets/index-DjSyb5oZ.js",
     "name": "index",
     "src": "index.html",
     "isEntry": true,
@@ -8,11 +8,11 @@
       "src/components/WorldMap.jsx"
     ],
     "css": [
-      "assets/index-CIgJe0tG.css"
+      "assets/index-BeiZkM3j.css"
     ]
   },
   "src/components/WorldMap.jsx": {
-    "file": "assets/WorldMap-DFy2X0-J.js",
+    "file": "assets/WorldMap-DpZfsLVe.js",
     "name": "WorldMap",
     "src": "src/components/WorldMap.jsx",
     "isDynamicEntry": true,
